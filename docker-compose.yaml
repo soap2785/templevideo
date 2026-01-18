@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: ./src
+    restart: always
+    container_name: bot
+    depends_on:
+      - provider
+  provider:
+    build: ./provider
+    restart: always
+    container_name: provider
+    ports:
+      - "4416:4416"

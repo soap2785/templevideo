@@ -1,3 +1,6 @@
-from app.app import bot
+from asyncio import run
 
-__all__ = (bot,)
+from app.app.bot import Start
+
+
+run(Start())

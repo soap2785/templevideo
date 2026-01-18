@@ -1,2 +1,5 @@
 aiogram==3.24.0
 python-dotenv==1.2.1
+aiohttp==3.13.3
+yt-dlp[default]==2025.12.8
+bgutil-ytdlp-pot-provider==1.2.2
